@@ -1,6 +1,6 @@
 cask "vernet" do
-  version "1.10.0+93"
-  sha256 "40ba0e0089ee5685485ab189c483cd3aff7c4e9c31f33adb93d8737fba55deaa"
+  version "1.10.1+94"
+  sha256 "45fc2cb9fda9d895d81e2c14dee649228343c0ebc6e98b280cd551c8f6066411"
 
   url "https://github.com/osociety/vernet/releases/download/v#{version}/Vernet-v#{version}-macos.dmg"
   name "Vernet"
